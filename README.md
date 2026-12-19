@@ -14,7 +14,8 @@ A source-tracked, verification-first knowledge base intended to improve **KhasiG
 ## Repository map
 
 - `research/language_profile.md` — language overview and research priorities.
-- `research/rag_design.md` — recommended ingestion and KhasiGPT retrieval architecture.
+- `research/rag_design.md` — model-first ingestion, retrieval and live web research architecture.
+- `research/data_resources_and_acquisition.md` — corpus inventory, access conditions and responsible acquisition priorities.
 - `sources/source_registry.json` — discovered resources, what they contain, and access/licensing cautions.
 - `data/README.md` — data contribution rules and record schema.
 - `data/lexicon.template.json` — empty lexicon template.
@@ -29,6 +30,8 @@ A source-tracked, verification-first knowledge base intended to improve **KhasiG
 - **Khasi Digital Resources Project (KhasiDRP)** is a volunteer digitalisation effort for a Khasi–Khasi dictionary.
 - **Bharatavani** lists multiple Khasi dictionary resources, including learner and bilingual dictionaries. Check each item's own terms before reuse.
 - **Project BoLI** publishes Khasi speech/transcription/translation previews and describes a larger research dataset. Its public showcase identifies CC BY-NC-SA 4.0 for the preview; the full dataset has separate access conditions. Do not assume the preview licence covers the full dataset.
+- **Khasi monolingual dataset (India Data)** reports over 203,000 sentences and approximately 15 million tokens; its user agreement and source terms must be checked before use.
+- **Bapyn English–Khasi parallel corpus** reports 70,065 sentence pairs and a CC BY-NC 4.0 licence, with gated access conditions. This is not automatically suitable for a commercial service.
 
 See the source registry for URLs and notes.
 
