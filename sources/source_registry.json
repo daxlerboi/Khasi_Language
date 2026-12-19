@@ -9,7 +9,9 @@
       "url": "https://www.islrn.org/resources/926-738-235-188-8/",
       "publisher_or_host": "ISLRN record; source points to ELRA catalogue",
       "resource_type": "annotated_text_corpus",
-      "language": ["Khasi"],
+      "language": [
+        "Khasi"
+      ],
       "reported_coverage": {
         "sentences": 4386,
         "words": 83312,
@@ -17,8 +19,16 @@
         "tokens_including_punctuation": 94651
       },
       "description": "Khasi sentences extracted from prescribed secondary, higher-secondary, undergraduate and postgraduate textbooks (2015–2016); manually POS-tagged using the BIS tagset.",
-      "research_value": ["formal_written", "educational", "POS_tagging", "syntax_research"],
-      "limitations": ["Textbook-derived language may not represent casual conversation.", "The metadata record does not establish an open redistribution licence."],
+      "research_value": [
+        "formal_written",
+        "educational",
+        "POS_tagging",
+        "syntax_research"
+      ],
+      "limitations": [
+        "Textbook-derived language may not represent casual conversation.",
+        "The metadata record does not establish an open redistribution licence."
+      ],
       "access_status": "catalogued; obtain access and licence terms from ELRA/rightsholder",
       "reuse_status": "do_not_copy_until_permission_and_terms_verified",
       "confidence": "high_for_catalogue_metadata",
@@ -31,14 +41,32 @@
       "url": "https://www.arts.chula.ac.th/chulaseal/2024/03/05/arunodaya-quadrilingual-dictionary-of-khasi-hindi-english-and-thai-officially-launched/",
       "publisher_or_host": "Chulalongkorn University Center of Excellence in Southeast Asian Linguistics; collaboration with NEHU and NECTEC",
       "resource_type": "multilingual_dictionary",
-      "language": ["Khasi", "Hindi", "English", "Thai"],
+      "language": [
+        "Khasi",
+        "Hindi",
+        "English",
+        "Thai"
+      ],
       "reported_coverage": {
         "approximate_entries": 3000,
         "script": "Roman for Khasi and English index entries",
-        "domains": ["Agriculture", "Relatives", "Organs", "Verbs", "Grammatical word"]
+        "domains": [
+          "Agriculture",
+          "Relatives",
+          "Organs",
+          "Verbs",
+          "Grammatical word"
+        ]
       },
-      "research_value": ["lexicon", "sense_mapping", "domain_vocabulary", "everyday_language"],
-      "limitations": ["The official announcement describes it as an initial pilot and explicitly notes possible imperfections."],
+      "research_value": [
+        "lexicon",
+        "sense_mapping",
+        "domain_vocabulary",
+        "everyday_language"
+      ],
+      "limitations": [
+        "The official announcement describes it as an initial pilot and explicitly notes possible imperfections."
+      ],
       "access_status": "pilot application announced; contact project team for data access",
       "contact": "khasidict@gmail.com",
       "reuse_status": "metadata_only_until_permission_and_terms_verified",
@@ -52,10 +80,18 @@
       "url": "https://udaycruise2903.github.io/khasidrp/",
       "publisher_or_host": "Community/volunteer digital resource project",
       "resource_type": "monolingual_dictionary_project",
-      "language": ["Khasi"],
+      "language": [
+        "Khasi"
+      ],
       "description": "Volunteer effort to provide digital Khasi resources, including a Khasi-Khasi dictionary digitalisation project.",
-      "research_value": ["monolingual_definitions", "lexicon", "Khasi_usage"],
-      "limitations": ["Check the dictionary's underlying source, completeness, editorial process and reuse terms before extraction."],
+      "research_value": [
+        "monolingual_definitions",
+        "lexicon",
+        "Khasi_usage"
+      ],
+      "limitations": [
+        "Check the dictionary's underlying source, completeness, editorial process and reuse terms before extraction."
+      ],
       "access_status": "public project website",
       "reuse_status": "metadata_only_until_item_level_terms_verified",
       "confidence": "high_for_project_description",
@@ -68,10 +104,20 @@
       "url": "https://sec.bharatavani.in/khasi/dictionaries",
       "publisher_or_host": "Bharatavani",
       "resource_type": "dictionary_catalogue",
-      "language": ["Khasi", "Hindi", "English"],
+      "language": [
+        "Khasi",
+        "Hindi",
+        "English"
+      ],
       "description": "Catalogue lists multiple Khasi dictionary and glossary resources, including learner and bilingual dictionaries.",
-      "research_value": ["lexicon", "learner_vocabulary", "terminology"],
-      "limitations": ["Each dictionary may have different rights, edition, coverage and access conditions. Review the individual item."],
+      "research_value": [
+        "lexicon",
+        "learner_vocabulary",
+        "terminology"
+      ],
+      "limitations": [
+        "Each dictionary may have different rights, edition, coverage and access conditions. Review the individual item."
+      ],
       "access_status": "catalogue publicly discoverable",
       "reuse_status": "metadata_only_until_item_level_terms_verified",
       "confidence": "medium_high_for_catalogue_listing",
@@ -84,10 +130,19 @@
       "url": "https://nehu.ac.in/library/khasinews.html",
       "publisher_or_host": "North-Eastern Hill University Library",
       "resource_type": "bibliographic_index_and_digital_archive_project",
-      "language": ["Khasi"],
+      "language": [
+        "Khasi"
+      ],
       "description": "Indexes Khasi newspaper editorial-page articles for students and scholars. NEHU states that the printed bibliography is available for consultation and that a digital archive effort is underway.",
-      "research_value": ["contemporary_topics", "editorial_register", "bibliography", "research_leads"],
-      "limitations": ["An index is not a licence to reproduce newspaper articles. Copyright remains with relevant rightsholders."],
+      "research_value": [
+        "contemporary_topics",
+        "editorial_register",
+        "bibliography",
+        "research_leads"
+      ],
+      "limitations": [
+        "An index is not a licence to reproduce newspaper articles. Copyright remains with relevant rightsholders."
+      ],
       "access_status": "bibliographic index; consult NEHU library",
       "reuse_status": "metadata_and_bibliographic_references_only_without_permission",
       "confidence": "high_for_library_description",
@@ -100,11 +155,23 @@
       "url": "https://life.unreal-tece.co.in/showcase/boli-khasi-translation-2",
       "publisher_or_host": "Project BoLI / LiFE Showcase",
       "resource_type": "speech_transcription_translation_dataset_preview",
-      "language": ["Khasi", "English", "Hindi"],
+      "language": [
+        "Khasi",
+        "English",
+        "Hindi"
+      ],
       "description": "Public preview describes recordings, transcriptions in IPA and native scripts, English translations, prompts and speaker metadata. The full research dataset is described separately and requires research access/contact.",
-      "research_value": ["spoken_language", "parallel_sentences", "phonetics", "translation", "speaker_variation"],
+      "research_value": [
+        "spoken_language",
+        "parallel_sentences",
+        "phonetics",
+        "translation",
+        "speaker_variation"
+      ],
       "licence_reported_for_public_preview": "CC BY-NC-SA 4.0",
-      "limitations": ["The preview licence must not be assumed to cover the full dataset. Non-commercial and share-alike conditions apply to the preview; review attribution and exact dataset terms before use."],
+      "limitations": [
+        "The preview licence must not be assumed to cover the full dataset. Non-commercial and share-alike conditions apply to the preview; review attribution and exact dataset terms before use."
+      ],
       "access_status": "public preview; full dataset by request/research access",
       "reuse_status": "preview_only_under_CC_BY_NC_SA_4_0; full_dataset_permission_required",
       "confidence": "medium_high_for_showcase_metadata",
@@ -117,10 +184,19 @@
       "url": "https://csddindia.in/natural-language-processing-nlp-a-means-for-human-computer-interaction-using-the-khasi-language/",
       "publisher_or_host": "Council for Social and Digital Development",
       "resource_type": "technical_research_article",
-      "language": ["Khasi", "English"],
+      "language": [
+        "Khasi",
+        "English"
+      ],
       "description": "Discusses Khasi corpus construction and the Tham Khasi annotated corpus, including BIS POS annotation.",
-      "research_value": ["NLP_background", "corpus_design", "annotation"],
-      "limitations": ["Secondary technical discussion; use primary corpus metadata and underlying research for exact claims."],
+      "research_value": [
+        "NLP_background",
+        "corpus_design",
+        "annotation"
+      ],
+      "limitations": [
+        "Secondary technical discussion; use primary corpus metadata and underlying research for exact claims."
+      ],
       "access_status": "public article",
       "reuse_status": "cite_and_summarize; do not copy article text",
       "confidence": "medium",
@@ -133,15 +209,116 @@
       "url": "https://github.com/MWirelabs/northeastindianlp",
       "publisher_or_host": "MWirelabs community-maintained GitHub catalog",
       "resource_type": "resource_catalogue",
-      "language": ["Khasi", "other_Northeast_Indian_languages"],
+      "language": [
+        "Khasi",
+        "other_Northeast_Indian_languages"
+      ],
       "description": "Catalogues regional NLP resources and points to the Tham Khasi corpus and other tools/datasets.",
-      "research_value": ["resource_discovery", "related_NLP_tools"],
-      "limitations": ["Community-maintained catalogue; independently verify each linked resource and its licence."],
+      "research_value": [
+        "resource_discovery",
+        "related_NLP_tools"
+      ],
+      "limitations": [
+        "Community-maintained catalogue; independently verify each linked resource and its licence."
+      ],
       "access_status": "public repository",
       "reuse_status": "metadata_and_links_only",
       "confidence": "medium",
       "checked": "2026-12-19",
       "evidence_url": "https://github.com/MWirelabs/northeastindianlp"
+    },
+    {
+      "id": "khasi_monolingual_dataset_203k",
+      "name": "Khasi Monolingual Dataset (India Data)",
+      "url": "https://india-data.org/dataset-details/7ecb9ccc-5033-4863-8283-241218e2e0c5",
+      "publisher_or_host": "India Data for NLP",
+      "resource_type": "monolingual_text_corpus",
+      "language": [
+        "Khasi"
+      ],
+      "reported_coverage": {
+        "sentences": 203000,
+        "tokens_approximate": 15000000,
+        "created": "2025-06-11"
+      },
+      "description": "Dataset record describes over 203,000 Khasi sentences and approximately 15 million tokens compiled from permitted online news sources, with train, validation and test splits.",
+      "research_value": [
+        "language_modeling_research",
+        "lexical_coverage",
+        "domain_analysis",
+        "evaluation"
+      ],
+      "limitations": [
+        "Dataset record does not by itself establish permission for commercial model use, redistribution or indexing; inspect the data user agreement and item-level source terms.",
+        "News-derived language may underrepresent casual spoken Khasi and may contain editorial or domain-specific register."
+      ],
+      "access_status": "public dataset record; review download and data user agreement",
+      "reuse_status": "do_not_import_until_data_user_agreement_and_source_terms_reviewed",
+      "confidence": "high_for_catalogue_metadata",
+      "checked": "2026-12-19",
+      "evidence_url": "https://india-data.org/dataset-details/7ecb9ccc-5033-4863-8283-241218e2e0c5"
+    },
+    {
+      "id": "bapyn_english_khasi_parallel_corpus_70065",
+      "name": "Bapyn English–Khasi Extended Parallel Corpus",
+      "url": "https://huggingface.co/datasets/Bapynshngain/Bapyn-En-Kha",
+      "publisher_or_host": "Bapynshngain dataset publisher",
+      "resource_type": "parallel_translation_corpus",
+      "language": [
+        "English",
+        "Khasi"
+      ],
+      "reported_coverage": {
+        "sentence_pairs": 70065
+      },
+      "description": "Dataset card describes 70,065 aligned English and Khasi sentence pairs for machine translation and cross-lingual research.",
+      "research_value": [
+        "english_khasi_translation",
+        "parallel_examples",
+        "translation_evaluation"
+      ],
+      "licence_reported_for_public_preview": "CC BY-NC 4.0",
+      "limitations": [
+        "Dataset access requires accepting a contact-information sharing condition.",
+        "Confirm that the specific downloaded version and all upstream components are covered by the stated licence before use.",
+        "Non-commercial licence is not suitable for unrestricted commercial deployment."
+      ],
+      "access_status": "dataset card public; gated file access requires acceptance of access conditions",
+      "reuse_status": "research_only_after_terms_review; do_not_use_for_commercial_service_without_separate_permission",
+      "confidence": "high_for_dataset_card_metadata",
+      "checked": "2026-12-19",
+      "evidence_url": "https://huggingface.co/datasets/Bapynshngain/Bapyn-En-Kha"
+    },
+    {
+      "id": "project_boli_khasi_translation_resources",
+      "name": "Project BoLI Khasi Translation resources",
+      "url": "https://boli.unreal-tece.co.in/resources",
+      "publisher_or_host": "Project BoLI / Unreal-TecE",
+      "resource_type": "native_speaker_validated_speech_and_translation_dataset",
+      "language": [
+        "Khasi",
+        "English",
+        "Hindi"
+      ],
+      "description": "Project page describes a public preview with recordings, IPA and native-script transcriptions, English translations and speaker metadata. It describes a larger research dataset with at least 1,000 carefully selected translation sentences and broader morphosyntactic coverage.",
+      "research_value": [
+        "native_speaker_translation",
+        "spoken_language",
+        "morphosyntax",
+        "phonetics",
+        "evaluation"
+      ],
+      "licence_reported_for_public_preview": "CC BY-NC-SA 4.0",
+      "limitations": [
+        "The public preview and full research dataset have distinct access conditions.",
+        "The full dataset is available by research access/request and its licence must be confirmed separately.",
+        "Community contributors retain co-ownership; respect consent, attribution and revocation terms."
+      ],
+      "access_status": "public preview and research-access process",
+      "reuse_status": "preview_only_under_exact_CC_BY_NC_SA_terms; full_dataset_permission_required",
+      "confidence": "high_for_project_metadata",
+      "checked": "2026-12-19",
+      "evidence_url": "https://boli.unreal-tece.co.in/resources"
     }
   ]
 }
