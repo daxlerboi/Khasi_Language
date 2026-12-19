@@ -34,22 +34,14 @@ KhasiGPT needs examples of real Khasi usage, not only general research notes. Th
 - Best use: lexical/domain coverage, corpus analysis and possible language-model research after rights review.
 - Limitation: news text is not conversational speech. Read the dataset user agreement and inspect underlying source terms before use, especially for commercial deployment.
 
-### 4. Bapyn English–Khasi parallel corpus
-
-- Dataset card: https://huggingface.co/datasets/Bapynshngain/Bapyn-En-Kha
-- Reported size: 70,065 aligned English–Khasi sentence pairs.
-- Reported licence: CC BY-NC 4.0 on the dataset card.
-- Best use: translation examples and evaluation, after verifying exact version and provenance.
-- Limitations: access requires accepting a contact-information condition. The non-commercial licence does not authorize unrestricted commercial deployment. Do not copy into production without confirming terms.
-
-### 5. Arunodaya quadrilingual pilot dictionary
+### 4. Arunodaya quadrilingual pilot dictionary
 
 - Project announcement: https://www.arts.chula.ac.th/chulaseal/2024/03/05/arunodaya-quadrilingual-dictionary-of-khasi-hindi-english-and-thai-officially-launched/
 - Reported size: approximately 3,000 Khasi–Hindi–English–Thai entries.
 - Best use: lexical lookup and sense comparison.
 - Limitation: described as a pilot with possible imperfections. Seek data access and reuse permission; do not scrape or bulk-copy entries.
 
-### 6. KhasiDRP and Bharatavani
+### 5. KhasiDRP and Bharatavani
 
 - KhasiDRP: https://udaycruise2903.github.io/khasidrp/
 - Bharatavani Khasi dictionaries: https://sec.bharatavani.in/khasi/dictionaries
