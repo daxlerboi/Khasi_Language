@@ -259,37 +259,6 @@
       "evidence_url": "https://india-data.org/dataset-details/7ecb9ccc-5033-4863-8283-241218e2e0c5"
     },
     {
-      "id": "bapyn_english_khasi_parallel_corpus_70065",
-      "name": "Bapyn English–Khasi Extended Parallel Corpus",
-      "url": "https://huggingface.co/datasets/Bapynshngain/Bapyn-En-Kha",
-      "publisher_or_host": "Bapynshngain dataset publisher",
-      "resource_type": "parallel_translation_corpus",
-      "language": [
-        "English",
-        "Khasi"
-      ],
-      "reported_coverage": {
-        "sentence_pairs": 70065
-      },
-      "description": "Dataset card describes 70,065 aligned English and Khasi sentence pairs for machine translation and cross-lingual research.",
-      "research_value": [
-        "english_khasi_translation",
-        "parallel_examples",
-        "translation_evaluation"
-      ],
-      "licence_reported_for_public_preview": "CC BY-NC 4.0",
-      "limitations": [
-        "Dataset access requires accepting a contact-information sharing condition.",
-        "Confirm that the specific downloaded version and all upstream components are covered by the stated licence before use.",
-        "Non-commercial licence is not suitable for unrestricted commercial deployment."
-      ],
-      "access_status": "dataset card public; gated file access requires acceptance of access conditions",
-      "reuse_status": "research_only_after_terms_review; do_not_use_for_commercial_service_without_separate_permission",
-      "confidence": "high_for_dataset_card_metadata",
-      "checked": "2026-12-19",
-      "evidence_url": "https://huggingface.co/datasets/Bapynshngain/Bapyn-En-Kha"
-    },
-    {
       "id": "project_boli_khasi_translation_resources",
       "name": "Project BoLI Khasi Translation resources",
       "url": "https://boli.unreal-tece.co.in/resources",
